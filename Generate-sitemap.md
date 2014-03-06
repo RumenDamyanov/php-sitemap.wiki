@@ -1,4 +1,4 @@
-#### Example: How to generate sitemap file
+#### Example: How to generate sitemap fil
 
 ```php
 Route::get('mysitemap', function(){

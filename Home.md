@@ -10,4 +10,4 @@
 
 ##### Tutorials
 
-[Generate a sitemap using Laravel](http://blog.mario-basic.from.hr/generate-a-sitemap-using-laravel/)
+[Generate a sitemap using Laravel](http://mariobasic.com/generate-a-sitemap-using-laravel/)

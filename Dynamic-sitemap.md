@@ -65,6 +65,7 @@ Route::get('sitemap', function(){
             foreach ($post->images as $image) {
                 $images[] = array(
                     'url' => $image->url,
+                    'title' => $image->title,
                     'caption' => $image->caption
                 );
             }

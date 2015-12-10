@@ -59,9 +59,9 @@ Route::get('sitemap', function(){
     // create new sitemap object
     $sitemap = App::make("sitemap");
 
-    // set cache (key (string), duration in minutes (Carbon|Datetime|int), turn on/off (boolean))
+    // set cache key (string), duration in minutes (Carbon|Datetime|int), turn on/off (boolean)
     // by default cache is disabled
-    $sitemap->setCache('laravel.sitemap', 3600);
+    $sitemap->setCache('laravel.sitemap', 60);
 
     // check if there is cached sitemap and build new only if is not
     if (!$sitemap->isCached())

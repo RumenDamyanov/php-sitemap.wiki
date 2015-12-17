@@ -10,8 +10,3 @@
 [How to generate simple sitemap file](https://github.com/RoumenDamianoff/laravel-sitemap/wiki/Generate-sitemap)
 
 [How to generate BIG sitemaps (with more than 1 000 000 elements)](https://github.com/RoumenDamianoff/laravel-sitemap/wiki/Generate-BIG-sitemaps)
-
-
-##### Tutorials
-
-[Generate a sitemap using Laravel](http://mariobasic.com/generate-a-sitemap-using-laravel/)

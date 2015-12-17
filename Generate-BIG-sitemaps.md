@@ -26,11 +26,11 @@ Route::get('BigSitemap', function()
         else
         {
                 // generate new sitemap file
-                $s2->store('xml','sitemap-'.$sitemapCounter);
+                $sitemap->store('xml','sitemap-'.$sitemapCounter);
                 // add the file to the sitemaps array
-                $s2->addSitemap(secure_url('sitemap-'.$sitemapCounter.'.xml'));
+                $sitemap->addSitemap(secure_url('sitemap-'.$sitemapCounter.'.xml'));
                 // reset items array (clear memory)
-                $s2->model->resetItems();
+                $sitemap->model->resetItems();
                 // reset the counter
                 $counter = 0;
                 // count generated sitemap

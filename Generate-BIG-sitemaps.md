@@ -1,4 +1,4 @@
-#### Example: How to generate BIG sitemaps (with more than 1 000 000 elements)
+#### How to generate BIG sitemaps (with more than 1 000 000 elements)
 
 ```php
 Route::get('BigSitemap', function()

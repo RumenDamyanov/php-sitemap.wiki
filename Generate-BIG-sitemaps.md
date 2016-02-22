@@ -16,26 +16,24 @@ Route::get('BigSitemap', function()
     // add every product to multiple sitemaps with one sitemapindex
     foreach ($products as $p)
     {
-        if ($counter < 50000)
+        if ($counter == 50000) 
         {
-            // add product to items array
-            $sitemap->add($p->slug, $p->modified, $p->priority, $p->freq);
-            // count number of elements
-            $counter++;
+            // generate new sitemap file
+            $sitemap->store('xml','sitemap-'.$sitemapCounter);
+            // add the file to the sitemaps array
+            $sitemap->addSitemap(secure_url('sitemap-'.$sitemapCounter.'.xml'));
+            // reset items array (clear memory)
+            $sitemap->model->resetItems();
+            // reset the counter
+            $counter = 0;
+            // count generated sitemap
+            $sitemapCounter++;
         }
-        else
-        {
-                // generate new sitemap file
-                $sitemap->store('xml','sitemap-'.$sitemapCounter);
-                // add the file to the sitemaps array
-                $sitemap->addSitemap(secure_url('sitemap-'.$sitemapCounter.'.xml'));
-                // reset items array (clear memory)
-                $sitemap->model->resetItems();
-                // reset the counter
-                $counter = 0;
-                // count generated sitemap
-                $sitemapCounter++;
-        }
+
+        // add product to items array
+        $sitemap->add($p->slug, $p->modified, $p->priority, $p->freq);
+        // count number of elements
+        $counter++;
       }
 
       // you need to check for unused items

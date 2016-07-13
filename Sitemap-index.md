@@ -91,7 +91,7 @@ Route::get('sitemap-store', function()
 
     foreach ($tags as $tag)
     {
-        $sitemap-tags->add($tag->slug, null, '0.5', 'weekly');
+        $sitemap_tags->add($tag->slug, null, '0.5', 'weekly');
     }
 
     // create file sitemap-tags.xml in your public folder (format, filename)

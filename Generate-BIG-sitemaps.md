@@ -1,8 +1,7 @@
 #### How to generate BIG sitemaps (with more than 1 000 000 elements)
 
 ```php
-Route::get('BigSitemap', function()
-{
+Route::get('BigSitemap', function() {
     // create new sitemap object
     $sitemap = App::make("sitemap");
 
@@ -49,5 +48,4 @@ Route::get('BigSitemap', function()
 
        // generate new sitemapindex that will contain all generated sitemaps above
        $sitemap->store('sitemapindex','sitemap');
-    }
 });

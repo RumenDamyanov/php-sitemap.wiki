@@ -52,7 +52,7 @@ Also in the `bootstrap/app.php`, add the following:
 Finally, add the following to your `routes/web.php`
 
 ```php
-Route::get('mysitemap', function(){
+$app->get('mysitemap', function(){
 
     // create new sitemap object
     $sitemap = app()->make("sitemap");

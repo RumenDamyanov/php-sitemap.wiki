@@ -62,7 +62,7 @@ Route::get('mysitemap', function(){
     $sitemap->add(\URL::to('page'), '2012-08-26T12:30:00+02:00', '0.9', 'monthly');
 
     // get all posts from db
-    $posts = DB::table('posts')->orderBy('created_at', 'desc')->get();
+    $posts = \DB::table('posts')->orderBy('created_at', 'desc')->get();
 
     // add every post to the sitemap
     foreach ($posts as $post)

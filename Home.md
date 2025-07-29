@@ -19,9 +19,9 @@ This directory contains practical examples for using the `rumenx/php-sitemap` pa
 
 ### Specific Use Cases
 
-- **[e-commerce](e-commerce)** - Product catalogs and categories
-- **[blog-cms](blog-cms)** - Posts, pages, and content management
-- **[multilingual](multilingual)** - Multi-language sites with hreflang
+- **[e-commerce](E‐commerce-Sitemap)** - Product catalogs and categories
+- **[blog-cms](Blog-&-CMS-Sitemap)** - Posts, pages, and content management
+- **[multilingual](Multilingual-Sitemap)** - Multi-language sites with hreflang
 - **[google-news](Google-News-Sitemap)** - News sitemaps for Google News
 
 ### Performance & Optimization

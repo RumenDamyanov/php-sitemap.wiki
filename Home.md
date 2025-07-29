@@ -54,8 +54,8 @@ php --version
 
 ## 🔗 Additional Resources
 
-- [Main Documentation](../README.md)
-- [Contributing Guide](../CONTRIBUTING.md)
+- [Main Documentation](../blob/master/README.md)
+- [Contributing Guide](../blob/master/CONTRIBUTING.md)
 
 ---
 

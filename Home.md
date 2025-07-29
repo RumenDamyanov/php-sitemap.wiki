@@ -12,7 +12,7 @@ This directory contains practical examples for using the `rumenx/php-sitemap` pa
 
 ### Advanced Examples
 
-- **[dynamic-sitemaps](dynamic-sitemaps)** - Database-driven sitemaps with caching
+- **[dynamic-sitemaps](Dynamic-Sitemaps)** - Database-driven sitemaps with caching
 - **[sitemap-index](sitemap-index)** - Managing multiple sitemaps with sitemap index
 - **[large-scale-sitemaps](large-scale-sitemaps)** - Handling millions of URLs efficiently
 - **[rich-content](rich-content)** - Images, videos, translations, and Google News
@@ -22,7 +22,7 @@ This directory contains practical examples for using the `rumenx/php-sitemap` pa
 - **[e-commerce](e-commerce)** - Product catalogs and categories
 - **[blog-cms](blog-cms)** - Posts, pages, and content management
 - **[multilingual](multilingual)** - Multi-language sites with hreflang
-- **[google-news](google-news)** - News sitemaps for Google News
+- **[google-news](Google-News-Sitemap)** - News sitemaps for Google News
 
 ### Performance & Optimization
 
@@ -36,7 +36,7 @@ Choose an example based on your use case:
 
 1. **New to sitemaps?** → Start with [basic-usage](basic-usage)
 2. **Using Laravel/Symfony?** → Check [framework-integration](framework-integration)
-3. **Large website?** → See [large-scale-sitemaps](large-scale-sitemaps) and [sitemap-index](sitemap-index)
+3. **Large website?** → See [large-scale-sitemaps](Large-Scale-Sitemaps) and [sitemap-index](sitemap-index)
 4. **E-commerce site?** → Go to [e-commerce](e-commerce)
 5. **News website?** → Start with [google-news](google-news)
 

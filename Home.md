@@ -12,7 +12,7 @@ This directory contains practical examples for using the `rumenx/php-sitemap` pa
 
 ### Advanced Examples
 
-- **[dynamic-sitemaps](Dynamic-Sitemaps)** - Database-driven sitemaps with caching
+- **[dynamic-sitemaps](Dynamic-Sitemap)** - Database-driven sitemaps with caching
 - **[sitemap-index](sitemap-index)** - Managing multiple sitemaps with sitemap index
 - **[large-scale-sitemaps](large-scale-sitemaps)** - Handling millions of URLs efficiently
 - **[rich-content](rich-content)** - Images, videos, translations, and Google News

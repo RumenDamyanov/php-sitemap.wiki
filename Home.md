@@ -1,14 +1,33 @@
-# php-sitemap
+# 🗺️ php-sitemap
 
 Generate XML, text, HTML, and Google News sitemaps from PHP 8.3 or newer. Add URLs with `add()` or `addItem()`, then render with `render()`. `Sitemap::store()` rejects a filename that leaves the target directory.
 
-Committed examples:
+## 📚 Guides
 
-- [Basic usage](https://github.com/RumenDamyanov/php-sitemap/blob/master/examples/basic-usage.md)
-- [Framework integration](https://github.com/RumenDamyanov/php-sitemap/blob/master/examples/framework-integration.md)
-- [Rendering formats](https://github.com/RumenDamyanov/php-sitemap/blob/master/examples/rendering-formats.md)
-- [Sitemap index](https://github.com/RumenDamyanov/php-sitemap/blob/master/examples/sitemap-index.md)
-- [Google News](https://github.com/RumenDamyanov/php-sitemap/blob/master/examples/google-news.md)
-- [All examples](https://github.com/RumenDamyanov/php-sitemap/tree/master/examples)
+### 🚀 Start here
+- ⚡ **[Basic Usage](basic-usage)** — A sitemap in a few calls
+- ✨ **[Fluent Interface](fluent-interface)** — Method chaining
+- ✅ **[Validation and Configuration](validation-and-configuration)** — Priorities, frequencies, and config
+- 🖼️ **[Rendering Formats](rendering-formats)** — XML, HTML, text, and more
 
-Repository: <https://github.com/RumenDamyanov/php-sitemap>
+### 🔌 Frameworks
+- 🧩 **[Framework Integration](framework-integration)** — Laravel, Symfony, and plain PHP
+
+### 📈 Scale
+- 🔄 **[Dynamic Sitemaps](dynamic-sitemaps)** — Built from application data
+- 🗂️ **[Sitemap Index](sitemap-index)** — Split a large site
+- 🏢 **[Large Scale](large-scale-sitemaps)** — Many URLs
+- 🧠 **[Memory](memory-optimization)** — Keep generation small
+- ⚡ **[Caching](caching-strategies)** — Avoid rebuilding every request
+- ⏰ **[Automated Generation](automated-generation)** — Build on a schedule
+
+### 🎯 Content
+- 🖼️ **[Rich Content](rich-content)** — Images, video, and alternates
+- 📰 **[Google News](google-news)** — News sitemaps
+- 🌍 **[Multilingual](multilingual)** — Language alternates
+- 🛒 **[E-commerce](e-commerce)** — Catalogs and categories
+- 📝 **[Blog and CMS](blog-cms)** — Posts and pages
+
+## 🔗 Elsewhere
+- 💻 [Repository](https://github.com/RumenDamyanov/php-sitemap)
+- 📦 [Packagist](https://packagist.org/packages/rumenx/php-sitemap)
